@@ -61,7 +61,7 @@
   "author": "wickes1",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "html-entities": "^2.6.0",
     "http-proxy-agent": "^7.0.2",
     "https-proxy-agent": "^7.0.6"
@@ -72,8 +72,8 @@
     "@commitlint/config-conventional": "^19.8.1",
     "@types/jest": "^29.5.14",
     "@types/node": "^20.19.43",
-    "@typescript-eslint/eslint-plugin": "^8.71.2",
-    "@typescript-eslint/parser": "^8.71.2",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jest": "^28.14.0",
